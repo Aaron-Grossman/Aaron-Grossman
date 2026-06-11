@@ -1,9 +1,6 @@
-# 💫 About Me:
-## About Me<br><br>I'm Aaron Grossman, a Computer Engineering student at Virginia Tech focused on embedded systems, FPGA development, hardware verification, and VLSI. I have internship experience in FPGA verification, Ethernet hardware, firmware development, and cybersecurity-focused systems through roles at Owl Cyber Defense and Moog. Outside of engineering, I'm involved with technical theatre, and maintain a home lab where I experiment with self-hosted services, automation, and AI infrastructure.
+# 🧑‍💻 About Me:
+## <br><br>I'm Aaron Grossman, a Computer Engineering student at Virginia Tech focused on embedded systems, FPGA development, hardware verification, and VLSI. I have internship experience in FPGA verification, Ethernet hardware, firmware development, and cybersecurity-focused systems through roles at Owl Cyber Defense and Moog. Outside of engineering, I'm involved with technical theatre, and maintain a home lab where I experiment with self-hosted services, automation, and AI infrastructure.
 
-
-## 🌐 Socials:
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/aaron-grossman26) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:aaronhenryg@gmail.com) 
 
 # 💻 Tech Stack
 
@@ -54,3 +51,7 @@
 ![Home Assistant](https://img.shields.io/badge/Home%20Assistant-41BDF5.svg?style=flat&logo=homeassistant&logoColor=white)
 ![Nginx](https://img.shields.io/badge/Nginx-009639.svg?style=flat&logo=nginx&logoColor=white)
 ![Ubiquiti](https://img.shields.io/badge/Ubiquiti-0559C9.svg?style=flat&logo=ubiquiti&logoColor=white)
+
+
+## 🌐 Socials:
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/aaron-grossman26) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:aaronhenryg@gmail.com) 
