@@ -1,5 +1,5 @@
 # 🧑‍💻 About Me:
-## <br><br>I'm Aaron Grossman, a Computer Engineering student at Virginia Tech focused on embedded systems, FPGA development, hardware verification, and VLSI. I have internship experience in FPGA verification, Ethernet hardware, firmware development, and cybersecurity-focused systems through roles at Owl Cyber Defense and Moog. Outside of engineering, I'm involved with technical theatre, and maintain a home lab where I experiment with self-hosted services, automation, and AI infrastructure.
+## I'm Aaron Grossman, a Computer Engineering student at Virginia Tech focused on embedded systems, FPGA development, hardware verification, and VLSI. I have internship experience in FPGA verification, Ethernet hardware, firmware development, and cybersecurity-focused systems through roles at Owl Cyber Defense and Moog. Outside of engineering, I'm involved with technical theatre, and maintain a home lab where I experiment with self-hosted services, automation, and AI infrastructure.
 
 
 # 💻 Tech Stack
